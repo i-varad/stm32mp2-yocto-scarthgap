@@ -1,0 +1,6 @@
+*.ext4
+*.raw
+*.wic
+*.img
+*.tar.*
+

@@ -1,0 +1,4 @@
+44G	/home/zoro/project/stm32mp2-yocto
+11G	/home/zoro/project/stm32mp2-yocto/build-openstlinuxweston-stm32mp2/downloads
+5.0G	/home/zoro/project/stm32mp2-yocto/build-openstlinuxweston-stm32mp2/sstate-cache
+3.7G	/home/zoro/project/stm32mp2-yocto/build-openstlinuxweston-stm32mp2/tmp-glibc/deploy/images/stm32mp2

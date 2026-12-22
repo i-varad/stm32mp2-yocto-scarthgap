@@ -1,0 +1,10 @@
+  884.14 s  ( 14.74 min)  libopencsd-1.4.0-r0:do_fetch
+  707.89 s  ( 11.80 min)  boost-1.84.0-r0:do_compile
+  528.28 s  (  8.80 min)  boost-1.84.0-r0:do_install
+  461.65 s  (  7.69 min)  boost-1.84.0-r0:do_fetch
+  428.79 s  (  7.15 min)  gdb-14.2-r0:do_compile
+  417.36 s  (  6.96 min)  librsvg-2.57.1-r0:do_fetch
+  348.84 s  (  5.81 min)  librsvg-native-2.57.1-r0:do_compile
+  347.42 s  (  5.79 min)  st-image-weston-1.0-r0:do_rootfs
+  313.15 s  (  5.22 min)  glslang-native-1_1.3.275.0-r0:do_fetch
+  282.65 s  (  4.71 min)  binutils-2.42-r0:do_compile

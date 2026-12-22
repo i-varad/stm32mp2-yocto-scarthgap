@@ -1,0 +1,10 @@
+ 3106.24 s  ( 51.77 min)  rust-llvm-native-1.75.0-r0:do_compile
+ 2855.28 s  ( 47.59 min)  tf-m-stm32mp-v2.1.4-stm32mp-r2.1-r0:do_fetch
+ 1870.88 s  ( 31.18 min)  optee-os-stm32mp-4.0.0-stm32mp-r3.1-r0:do_compile
+ 1690.49 s  ( 28.17 min)  iso-codes-4.16.0-r0:do_fetch
+ 1449.22 s  ( 24.15 min)  gcnano-userland-multi-binary-stm32mp-6.4.21+20250226-r0:do_fetch
+ 1389.84 s  ( 23.16 min)  linux-stm32mp-6.6.129-stm32mp-r3.1-r0:do_compile
+ 1334.17 s  ( 22.24 min)  systemd-1_255.21-r0:do_fetch
+ 1320.21 s  ( 22.00 min)  tf-a-stm32mp-v2.10.24-stm32mp-r3.1-r0:do_compile
+ 1285.58 s  ( 21.43 min)  linux-stm32mp-6.6.129-stm32mp-r3.1-r0:do_compile_kernelmodules
+ 1212.75 s  ( 20.21 min)  rust-native-1.75.0-r0:do_install

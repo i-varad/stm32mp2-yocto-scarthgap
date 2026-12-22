@@ -1,0 +1,20 @@
+total 76K
+-rw-r--r-- 1 zoro zoro 1.2K Dec 22 09:45 FlashLayout_emmc_stm32mp235f-dk-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.4K Dec 22 09:45 FlashLayout_emmc_stm32mp257f-dk-ca35tdcid-ostl-m33-examples-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.3K Dec 22 09:45 FlashLayout_emmc_stm32mp257f-dk-ca35tdcid-ostl-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.2K Dec 22 09:45 FlashLayout_emmc_stm32mp257f-dk-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.4K Dec 22 09:45 FlashLayout_emmc_stm32mp257f-ev1-ca35tdcid-ostl-m33-examples-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.3K Dec 22 09:45 FlashLayout_emmc_stm32mp257f-ev1-ca35tdcid-ostl-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.2K Dec 22 09:45 FlashLayout_emmc_stm32mp257f-ev1-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.3K Dec 22 09:45 FlashLayout_nor-sdcard_stm32mp257f-ev1-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.4K Dec 22 09:45 FlashLayout_sdcard_stm32mp215f-dk-ca35tdcid-ostl-m33-examples-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.3K Dec 22 09:45 FlashLayout_sdcard_stm32mp215f-dk-ca35tdcid-ostl-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.2K Dec 22 09:45 FlashLayout_sdcard_stm32mp215f-dk-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.2K Dec 22 09:45 FlashLayout_sdcard_stm32mp235f-dk-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.4K Dec 22 09:45 FlashLayout_sdcard_stm32mp257f-dk-ca35tdcid-ostl-m33-examples-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.3K Dec 22 09:45 FlashLayout_sdcard_stm32mp257f-dk-ca35tdcid-ostl-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.2K Dec 22 09:45 FlashLayout_sdcard_stm32mp257f-dk-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.4K Dec 22 09:45 FlashLayout_sdcard_stm32mp257f-ev1-ca35tdcid-ostl-m33-examples-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.4K Dec 22 09:45 FlashLayout_sdcard_stm32mp257f-ev1-ca35tdcid-ostl-m33-examples-sram-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.3K Dec 22 09:45 FlashLayout_sdcard_stm32mp257f-ev1-ca35tdcid-ostl-optee.tsv
+-rw-r--r-- 1 zoro zoro 1.3K Dec 22 09:45 FlashLayout_sdcard_stm32mp257f-ev1-optee.tsv
